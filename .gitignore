@@ -1,0 +1,12 @@
+*.txt
+*.db
+
+__pycache__
+
+agent
+
+résumé
+
+database
+
+.pytest_cache
